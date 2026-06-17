@@ -1,0 +1,1409 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.contaner{
+    width: 100%;
+}
+.navbar{
+    width: 100%;
+    height: 100px;
+    background-color: #1f2120;
+    display: flex;
+    justify-content: space-around;
+    src: url("D:/Fonts/Bungee_Spice,Cairo,Farro.zip");
+    font-family: "Cairo", sans-serif;
+    font-weight: bolder;
+}
+.nav-lift  {
+    margin: auto 0;
+    margin-left: 100px;
+}
+.nav-lift p{
+    text-decoration: none !important;
+    font-size: 10px;
+    color: white;
+    transform: translateY(-7px);
+    font-weight: normal;
+    text-align: center;
+}
+.nav-lift a{
+    text-decoration: none !important;
+    font-weight: bolder;
+}
+.navbar a:hover {
+    color: #5cd2b9;
+    transition: 0.5s;
+}
+.nav-lift a h3{
+    font-size: 55px;
+    padding: 0;
+    color: #5cd2b9; 
+}
+.nav-right{
+    display: flex;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+    padding: 0px 20px;
+    
+}
+.nav-right a{
+    text-decoration: none !important;
+    padding: 0 20px;
+    color: white;
+    font-size: 16px;
+}
+.nav-right a i{
+    color: #5cd2b9;
+} 
+/* WE ARE CREATIVE DESIGN AGENCY */
+ .main{
+    background-image: url("img/6.jpg" );
+    background-size: 100% 100%;
+    height: 650px;
+    background-repeat: no-repeat;    /* تمدّد صورة الخلفية لتغطي العنصر بالكامل عرضًا وارتفاعًا.*/
+    src: url("D:/Fonts/Bungee_Spice,Cairo,Farro.zip");
+    font-family: "Cairo", sans-serif;
+}
+
+.mainhom{
+    display: flex;
+    transform: translateX(30%);
+    align-items: center;
+    flex-direction: column;
+    color: white;
+    width: 50%;
+    padding: 130px 0;
+}
+
+.mainhom h4{
+    font-size: 18px;
+    padding-bottom: 15px;
+    color: #5cd2b9;
+}
+
+.spanh{
+    color: #5cd2b9;
+}
+
+.mainhom h2{
+    font-size: 70px;
+    font-weight: bolder;
+    line-height: 1;
+    padding-bottom: 20px;
+}
+
+.mainhom p{
+    font-size: 18px;
+    color: #dcdcdc81;
+    padding: 15px 0;
+    width: 450px;
+    line-height: 1.5;
+}
+
+.hr1{
+    width: 80px;
+    border: 2px solid #5cd2b9;
+}
+
+.aqon{
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform: translateY(-100%);
+    margin-right: 57%;
+    margin-top: 30px;
+    height: 200px;
+    font-weight: bolder;
+
+}
+
+.aqon div h4{
+    text-decoration: none !important;
+    color: white;
+    font-size: 20px;
+    margin-top: 20px;
+}
+
+.aqon div p{
+    transform: translatey(40px);
+    color: #5cd2b9;
+    font-size: 14px;
+    font-weight: bold;
+}
+.aqon a i{
+    color: #5cd2b9;
+    font-size: 70px;
+    padding: 25px;
+    margin-left: 20px;
+}
+.aqon a i:hover {
+    color: white;
+    transition: 0.5s;
+}
+.aqon div .hr2{
+    color: #5cd2b9;
+    width: 90px;
+    transform: translateY(20px);
+    border: 2px solid #131b19;
+}
+/* our-services */
+ .our-services{
+    background-color: black;
+    padding: 100px 180px;
+    height: 750px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 430px;
+    grid-template-rows: 240px 240px;
+    gap: 25px;
+}
+ .our-services img{
+    width: 80px;
+    height: 80px;
+    top: 0;
+}
+.our-services .srvicrs {
+    color: white;
+    text-align: center;
+    background-color: #1f21207c;
+    padding-top: 25px;
+}
+.our-services .srvicrs h3{
+    font-size: 25px;
+    src: url("D:/Fonts/Bungee_Spice,Cairo.zip");
+    font-family: "Cairo", sans-serif;
+    padding: 5px 0;
+}
+.our-services .srvicrs p{
+    font-size: 18px;
+    padding: 5px;
+    src: url("D:/Fonts/Bungee_Spice,Cairo,Farro.zip");
+    font-family: "Cairo", sans-serif;
+    color: #dcdcdcaf;
+    line-height: 1.5;
+}
+.our-services .srvicrs-3{
+    direction: ltr;
+    color: white;
+    padding:30px 0;
+    src: url("D:/Fonts/Bungee_Spice,Cairo,Farro.zip");
+    font-family: "Cairo", sans-serif;
+
+}
+.our-services .srvicrs-3 h5{
+    color: #5cd2b9;
+    font-size: 20px;
+    padding-top: 10px;
+}
+.our-services .srvicrs-3 h2{
+    font-size: 45px;
+}
+.our-services .srvicrs-3 h2 span{
+    color: #5cd2b9;
+}
+.our-services .srvicrs-3 .p1,.srvicrs-3 .p2{
+    font-size: 17px;
+    color: #dcdcdcaf;
+    padding: 15px 0;
+    line-height: 1.5;    
+}
+.our-services .srvicrs-3 hr{
+    border: 2px solid #5cd2b9;
+    width: 100px;
+    margin: 4px;
+}
+
+.srvicrs-1, .srvicrs-4{
+    margin-top: 30px;
+    height: 240px;
+}
+.our-services .srvicrs-5 ,.our-services .srvicrs-1{
+    background: #57C785;
+    background: linear-gradient(180deg, rgba(87, 199, 133, 0) 1%, rgba(92, 210, 185, 0.37) 93%);  
+}
+.our-services .srvicrs-3 button{
+    background-color: #5cd2b9;
+    width: 120px;
+    height: 50px;
+    color: white;
+    font-size: 16px;
+    margin: 35px 0;
+    cursor: pointer;
+    font-weight: bolder;
+}
+.srvicrs-3 button:hover{
+    background-color: white;
+    color: #399c63;
+    transition: 0.7s;
+
+}
+.about-text h1 span{
+    color: #5cd2b9;
+}
+/* about-us */
+.about-us{
+    background-color: #141313;
+    color: white;
+    display: flex;
+    padding: 100px 180px;
+    width: 100%;
+    height: 650px;
+    src: url("D:/Fonts/Bungee_Spice,Cairo,Farro.zip");
+    font-family: "Cairo", sans-serif;
+   
+}
+.about-img img{
+    width: 400px;
+    height: 550px;
+    position: relative;
+    z-index: 1;
+}
+.about-img img:after{
+    content: "";
+    width: 100%;
+    height: 100%;
+    color: #57C785;
+    opacity: .8;
+    position: absolute;
+    z-index: 5;
+}
+.about-text{
+    width: 700px;
+    padding: 20px 40px;
+}
+.about-text .text-h3{
+    font-size: 20px;
+    color: #5cd2b9;
+    letter-spacing: 3px;
+    padding-bottom: 10px ;
+}
+.about-text h1{
+    font-size: 50px;
+    line-height: 1;
+}
+.about-text hr {
+    width: 125px;
+    border: 2px solid #5cd2b9;
+    margin: 17px 0;
+}
+.about-text .text-p{
+    font-size: 18px;
+    color: #dcdcdcaf;
+    padding-bottom: 60px;
+    line-height: 1.5;
+}
+.about-us .about-aqon{
+    display: flex;
+}
+.about-aqon .aqon-code{
+    display: flex;
+}
+.aqon-code img{
+    width: 60px;
+    height: 60px;
+}
+.about-aqon .taxt h3{
+    padding: 0 15px;
+    font-size: 25px;
+}
+.about-aqon .taxt p{
+    padding: 0 15px;
+    color: #dcdcdcaf;
+    font-size: 16px;
+    line-height: 1.5;
+
+}
+.about-aqon .taxt{
+    width: 250px;
+}
+/*.nav-centar  */
+.nav-centar{
+    width: 100%;
+    height: 250px;
+    background-image: url("img/Untitled-1.jpg");
+    background-size: 100% 100%;
+    position: relative;
+    z-index: -1;
+}
+.nav-centar:after{
+    content: "";
+    width: 100%;
+    height: 100%;
+    background: #59c2ab;
+    background: linear-gradient(90deg, rgba(89, 194, 171, 0.41) 5%, rgba(9, 26, 15, 0.96) 79%);
+    opacity: .5;
+    position: absolute;
+    z-index: 1;
+}
+.nav_cnt{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    color: white;
+    z-index: 10;
+}
+.aqon_ncantar img{
+    width: 60px;
+    height: 60px;
+    margin-top: 10px;
+    transform: translateX(98px);
+}
+.aqon_ncantar{
+    src: url("D:/Fonts/Bungee_Spice,Cairo,Farro.zip");
+    font-family: "Cairo", sans-serif;
+    width: 270px;
+}
+.aqon_ncantar h1{
+    text-align: center;
+    padding-top: 5px;
+    font-size: 40px;
+    color: #5cd2b9;
+}
+.aqon_ncantar h1 span{
+    font-size: 30px;
+    padding-top: 5px;
+    color: white;
+}
+.aqon_ncantar h4{
+    text-align: center;
+    font-size: 18px;
+}
+/* Latest-Cases */
+.Latest-Cases{
+    width: 100%;
+    height: 950px;
+    background-color: black;
+    padding:100px 170px ;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0;
+}
+.Latest-Cases .Cases-text{
+    width: 660px;
+    height: 320px;
+    color: white;
+    src: url("D:/Fonts/Bungee_Spice,Cairo,Farro.zip");
+    font-family: "Cairo", sans-serif;
+}
+.Latest-Cases img{
+   width: 330px;
+   height: 395px;
+   padding: 10px 0;
+}
+.Cases-text h3{
+    color: #5cd2b9;
+}
+.Cases-text h1{
+    font-size: 50px;
+    padding: 0;
+}
+.Cases-text h1 span{
+    color: #5cd2b9;
+}
+.Cases-text hr{
+    border: 2px solid #5cd2b9;
+    width: 80px;
+}
+.Cases-text p{
+    padding-top: 70px ;
+    font-size: 20px;
+    line-height: 1.5;
+    color: #dcdcdcaf;
+}
+.Cases-text ul{
+    padding-top: 45px;
+}
+.Cases-text ul li{
+    font-size: 16px;
+    list-style: none;
+    transform: translateX(-5px);
+}
+.Cases-text ul li i{
+    font-size: 20px;
+    color: #5cd2b9;
+}
+/*.nav-centar2  */
+.nav-centar2{
+    width: 100%;
+    height: 200px;
+    background-image: url("img/55.jpg");
+    background-size: 100% 100%;
+    position: relative;
+    z-index: -1;
+}
+
+.nav-centar2:after{
+    content: "";
+    width: 100%;
+    height: 100%;
+    background: #000000;
+    background: linear-gradient(90deg, rgba(0, 0, 0, 0.67) 20%, rgba(89, 194, 171, 0.48) 65%);
+    opacity: .4;
+    position: absolute;
+    z-index: 1;
+}
+.nav_cnt2{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    z-index: 20;
+}
+.aqon_ncantar2 img{
+    width: 200px;
+    height: 80px;
+    padding: 0 10px;
+    filter: grayscale(100%);
+}
+/* chooste-us */
+.chooste-us{
+    src: url("D:/Fonts/Bungee_Spice,Cairo,Farro.zip");
+    font-family: "Cairo", sans-serif;
+    height: 850px;
+    width: 100%;
+    padding: 100px 200px ;
+    background-color: black;
+    color: white;
+    display: grid;
+    grid-template-columns: 500px 500px;
+    grid-template-rows: 200px 200px ;
+    justify-content: center;
+    gap: 100px 0px;
+}
+.chooste-us .chooste-2 p{
+    color: #dcdcdcaf;
+    line-height: 1.5;
+    font-size: 16px;
+    padding-top: 25px;
+}
+.chooste-us .chooste-1 h3{
+   color: #5cd2b9;
+   padding: 10px 0;
+}
+.chooste-us .chooste-1 h1{
+    font-size: 45px;
+    line-height: 1;
+}
+.chooste-us .chooste-1 h1 span{ 
+    color: #5cd2b9;
+}
+
+.chooste-us .chooste ul li{
+    font-size: 14px;
+    list-style: none;
+}
+.chooste-us .chooste ul li i{
+    font-size: 14px;
+    color: #5cd2b9;
+    padding: 5px 5px 5px 0;
+}
+.chooste-us .chooste ul {
+    padding: 50px 0;
+    font-weight: normal;
+}
+.video-wrapper {
+    position: relative;
+    width: 600px;
+    max-width: 90%;
+}
+  
+.video-poster {
+    width: 100%;
+    display: block;
+}
+  
+.play-button {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 80px;
+    height: 80px;
+    background: rgba(255, 255, 255, 0.3);
+    border: 4px solid white;
+    border-radius: 50%;
+    cursor: pointer;
+}
+  
+.play-button::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-40%, -50%);
+    width: 0;
+    height: 0;
+    border-left: 20px solid white;
+    border-top: 12px solid transparent;
+    border-bottom: 12px solid transparent;
+}
+    
+video {
+  display: none;
+  width: 100%;
+}
+    
+.chooste-us .chooste-2,.chooste-us .chooste-4{
+    transform: translateY(70px);
+}
+/*.our-team */
+.our-team{
+    width: 100%;
+    height: 350px;
+    background-image: url("img/Untitled-4 copy.jpg");
+    background-size: 100% 100%;
+    src: url("D:/Fonts/Bungee_Spice,Cairo,Farro.zip");
+    font-family: "Cairo", sans-serif;
+    color: white;
+    padding: 100px 0;
+    display: grid;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+}
+.our-team h3{
+    color: #5cd2b9;
+    font-size: 20px;
+    z-index: 10;
+}
+.our-team h1{
+    font-size: 45px;
+    z-index: 10;
+}
+.our-team h1 span{
+    color: #5cd2b9;
+    z-index: 10;
+}
+.our-team hr {
+    width: 100px;
+    border: 2px solid #5cd2b9;
+    margin: 5px;
+    transform: translateX(340px);
+    z-index: 10;
+}
+.our-team p{
+    width: 800px;
+    padding: 20px;
+    color: #dcdcdcaf;
+    font-size: 16px;
+    line-height: 1.5;
+    z-index: 11;
+}
+.our-team:after{
+    content: "";
+    width: 100%;
+    height: 100%;
+    background: #000000;
+    opacity: .4;
+    position: absolute;
+    z-index: 1;
+}
+/* expert-team */
+.expert-team{
+    background-image: url("img/Bg-1.jpg");
+    background-size: 100% 100%;
+    padding: 70px 200px;
+    display: grid;
+    grid-template-columns: 480px 480px;
+    grid-template-rows:250px 250px ;
+    gap: 40px 15px;
+    justify-content: center;
+    position: relative;
+    z-index: -1;
+}
+.expert-team .team{
+    display: flex;
+    background-color: #141313;
+    color: white;
+    z-index: 20;
+    src: url("D:/Fonts/Bungee_Spice,Cairo,Farro.zip");
+    font-family: "Cairo", sans-serif;
+}
+.expert-team:after{
+    content: "";
+    width: 100%;
+    height: 100%;
+    background: #000000;
+    opacity: .4;
+    position: absolute;
+    z-index: 1;
+}
+.team img{
+    width: 200px;
+    height: 200px;
+    transform: translate(-30px 50px);
+    filter: grayscale(100%);
+}
+.team .text h2{
+    padding: 5px 10px;
+    font-size: 25px;
+}
+.team .text h3{
+    padding: 5px 10px;
+    font-size: 18px;
+    color: #5cd2b9;
+}
+.team .text p{
+    padding: 30px 10px;
+    font-size: 16px;
+    color: #dcdcdcaf;
+    line-height: 1.5;
+}
+.expert-team .team .text .aqon i{
+    padding: 10px;
+    color: #5cd2b9;
+}
+.expert-team .team .text .aqon {
+    transform: translateY(-120px)
+}
+/* .latest-work */
+.latest-work{
+    width: 100%;
+    height: 300px;
+    src: url("D:/Fonts/Bungee_Spice,Cairo,Farro.zip");
+    font-family: "Cairo", sans-serif;
+    background-color: black;
+    color: white;
+    padding: 70px 0;
+    display: grid;
+    justify-content: center;
+    text-align: center;
+}
+.latest-work h3{
+    color: #5cd2b9;
+}
+.latest-work h1{
+    font-size: 45px;
+}
+.latest-work h1 span{
+    color: #5cd2b9;
+    z-index: 10;
+}
+.latest-work hr {
+    width: 100px;
+    border: 3px solid #5cd2b9;
+    margin: 5px;
+    transform: translateX(340px);
+}
+.latest-work p{
+    width: 800px;
+    padding-top: 20px ;
+    color: #dcdcdcaf;
+    font-size: 16px;
+    line-height: 1.5;
+    z-index: 11;
+}
+/* work-img */
+.work-img{
+   background-color: black;
+   text-align: center;
+   padding: 0 180px;
+   display: grid;
+   grid-template-columns: repeat(3 , auto);
+   gap: 15px 15px;
+   padding-bottom: 80px;
+
+}
+.work-img img{
+    width: 320px;
+    height:320px;
+}
+/* testimoninials */
+.testimoninials{
+    background-image: url("img/adadad.jpg");
+    background-size: cover;       /* تغطّي كل الشاشة بدون ضغط */
+    background-position: center;    
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    position: relative;
+    z-index: 1;
+    src: url("D:/Fonts/Bungee_Spice,Cairo,Farro.zip");
+    font-family: "Cairo", sans-serif;
+}
+.client-says {
+    z-index: 5;
+    width: 500px;
+    padding: 80px 0;
+}
+.client-says h3{
+   color: #5cd2b9;
+   font-size: 20px;
+   transform: translateY(20px);
+}
+.client-says h2{
+   color: white;
+   font-size: 60px;
+}
+.client-says h2 span{
+    color: #5cd2b9;
+}
+.client-says hr{
+    border: 1px solid #5cd2b9;
+    width: 100px;
+}
+.client-says p{
+    color: #dcdcdcaf;
+    line-height: 1.5;
+    font-size: 14px;
+    padding: 15px 0;
+}
+.testimoninials:after{
+    content: "";
+    width: 100%;
+    height: 100%;
+    background: #000000;
+    opacity: .6;
+    position: absolute;
+    z-index: 2;
+}
+.client-says button{
+    background-color: #5cd2b9;
+    width: 250px;
+    height: 50px;
+    color: white;
+    border: none;
+    font-size: 18px;
+    margin: 30px 0;
+    border: none;
+    font-weight: bolder;
+    cursor: pointer;
+}
+.client-says button:hover{
+    color: #399c63;
+    background-color: rgb(255, 255, 255);
+    transition: 0.6s;
+}
+.profel-adam{
+    width: 500px;
+    height: 200px;
+    margin: 150px 0;
+    background-color: #0303037e ;
+    position: relative;
+    z-index: 20;
+}
+.profel-adam p{
+    color: #dcdcdcaf;
+    padding: 20px 15px;
+    line-height: 1.5;
+    font-size: 16px;
+}
+.profel-adam .adam img{
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    margin: 15px 20px;
+    z-index: 5;
+    border-radius:40px
+}
+.profel-adam .adam{
+    display: flex;
+    justify-content: start;
+}
+.profel-adam .adam div h3  {
+    color: white;
+    padding: 20px 80px  0  80px;
+    font-size: 18px;
+}
+.adam i{
+    color: #5cd2b9;
+    font-size: 25px;
+    margin-top: 30px;
+    transform: translate(200px);
+    cursor: pointer;
+}
+
+.profel-adam .adam div h4  {
+    color: #5cd2b9;
+    padding: 0 80px;
+    font-size: 13px;
+    font-weight: bold;
+}
+/* our-blog */
+.our-blog{
+    width: 100%;
+    height: 340px;
+    src: url("D:/Fonts/Bungee_Spice,Cairo,Farro.zip");
+    font-family: "Cairo", sans-serif;
+    background-color: black;
+    color: white;
+    padding: 50px 0;
+    display: grid;
+    justify-content: center;
+    text-align: center;
+}
+.our-blog h3{
+    color: #5cd2b9;
+    font-size: 20px;
+    padding: 0;
+}
+.our-blog h1{
+    font-size: 45px;
+    padding-bottom: 5px;
+}
+.our-blog h1 span{
+    color: #5cd2b9;
+    z-index: 10;
+}
+.our-blog hr {
+    width: 100px;
+    border: 1px solid #5cd2b9;
+    margin-left: 340px ;
+    height: 0;
+    transform: translateY(-15px);
+}
+.our-blog p{
+    width: 800px;
+    padding-top: 20px;
+    color: #dcdcdcaf;
+    font-size: 16px;
+    line-height: 1.5;
+    z-index: 11;
+}
+/* blog-img */
+.blog-img{
+    display: flex;
+    justify-content: center;
+    padding: 0 200px 0 200px;
+    background-color: black;
+    color: white;
+    src: url("D:/Fonts/Bungee_Spice,Cairo,Farro.zip");
+    font-family: "Cairo", sans-serif;
+}
+.blog-img div{
+    padding: 0 10px;
+}
+.blog-img div img{
+    width: 300px;
+    height: 200px;
+}
+.blog-img div h2{
+    color: #5cd2b9;
+    font-size: 25px;
+    padding: 8px 0;
+    line-height: 1.2;
+}
+.blog-img div p{
+    font-size: 16px;
+    padding: 10px 0;
+    line-height: 1.4;
+    color: #dcdcdcaf;
+}
+.blog-img div div{
+    display: flex;
+    padding: 30px 0;
+}
+.blog-img div div i{
+    padding: 7px 5px 0 10px;
+    color: #5cd2b9;
+    font-size: 20px;
+} 
+.blog-img div div h3{
+    padding: 0px 10px;
+} 
+/* form */
+.form:after{
+    content: "";
+    width: 100%;
+    height: 100%;
+    top: 0;
+    background: #000000;
+    opacity: .8;
+    position: absolute;
+    z-index: 5;
+}
+.form{
+    display: flex;
+    justify-content: center;
+    height: 650px;
+    background-image: url("img/444.jpg");
+    background-size: 100% 100%;
+    padding:100px 250px ;
+    src: url("D:/Fonts/Bungee_Spice,Cairo,Farro.zip");
+    font-family: "Cairo", sans-serif;
+    position: relative;
+    z-index: 1;
+}
+.touch-in{
+    z-index: 10;
+}
+.input{
+    z-index: 10;
+}
+.form .touch-in .get-in .in{
+    display: flex;
+    padding: 15px 0;
+}
+fieldset{
+    width: 450px;
+    height: 470px;
+    border: 2PX solid #5cd2b9;
+}
+fieldset label{
+    font-size: 14px;
+    padding-left: 20px;
+    color: #5cd2b9;
+
+}
+.touch-in h3{
+    color: #5cd2b9;
+    padding-top: 0;
+    font-size: 20px;
+}
+.touch-in h2{
+    color: white;
+    font-size: 45px;
+}
+.touch-in hr{
+    width: 70px;
+    border: 1px solid #5cd2b9;
+    margin: 5px 0;
+    transform: translateY(-10px);
+
+}
+.touch-in p{
+    font-size: 14px;
+    color: #dcdcdcaf;
+    width: 600px;
+}
+.touch-in div p{
+    font-size: 14px;
+    color: #5cd2b9;
+    transform: translateY(-10px);
+}
+.touch-in div h3{
+    color: white;
+    font-size: 20px;
+}
+.touch-in{
+    padding: 0 15px;
+    transform: translateY(-10px);
+}
+.touch-in div{
+    transform: translateY(-5px);
+}
+.form .touch-in .get-in .in i{
+    font-size: 30px;
+    color: #5cd2b9;
+
+}
+.form .touch-in .in h3{
+  padding: 0px 15px;
+}
+.form .touch-in .in p{
+  padding: 5px 15px;
+}
+
+.form .touch-in .get-in{
+    padding: 0;
+}
+input[type="text"], input[type="email"]{
+    width: 450px;     /* العرض */
+    height: 35px;     /* الطول */
+    padding: 0 20px;
+    margin-left: 10px;
+    font-size: 16px;
+    border: 2PX solid #5cd2b9;
+    background-color: #1f21209c;
+
+  }
+textarea{
+    width: 450px;
+    margin: 0 10px;
+    border: 2PX solid #5cd2b9;
+    background-color: #1f21209c;
+}
+input[type="submit"]{
+    margin: 30px;
+    width: 420px;
+    height: 40px;
+    font-size: 20PX;
+    background-color: #5cd2b9;
+    color: white;
+    border: none;
+    font-weight: bolder;
+}
+input[type="submit"]:hover{
+    background-color: #ffffff;
+    color: #399c63;
+    transition: 0.6s;
+}
+/* footer */
+footer{
+    text-align: center;
+    background: #1a2e27;
+    background: radial-gradient(circle,rgba(26, 46, 39, 1) 3%, rgba(5, 4, 4, 1) 77%);
+    width: 100%;
+    height: 530px;
+    color: white;
+    src: url("D:/Fonts/Bungee_Spice,Cairo,Farro.zip");
+    font-family: "Cairo", sans-serif;
+}
+.footer-logo  a{
+    text-decoration: none;
+    font-weight: bolder;
+}
+.footer-logo  h3{
+ padding-top: 50px ;
+ font-size: 50px;
+ color: #5cd2b9;
+}
+.footer-logo p{
+    font-size: 10px;
+    transform: translateY(-25px);
+    color: #dcdcdcea;
+}
+ .footer-link {
+    padding-top: 50px;
+}
+ .footer-link a{
+    padding: 22px;
+    text-decoration: none;
+    font-size: 18x;
+    color: #5cd2b9;
+}
+.footer-link a:hover{
+    color: #60726d;
+}
+footer .footer-p-top{
+    padding-top:50px;
+    padding-bottom: 50px;
+    width: 520px;
+    font-size: 14px;
+    color: white;
+    transform: translateX(410px);
+    line-height: 1.5;
+
+}
+footer .aqon-footer  {
+   color: #5cd2b9;
+   padding-left:20px ;
+   font-size: 20px;
+}
+footer .aqon-footer i{
+    padding: 10px;
+    cursor: pointer;
+
+}
+footer .footer-p-bat{
+    padding-top: 70px;
+    color: #dcdcdc88;
+    font-size: 14px;
+}
+    /* /////////////////////////////////////////////////////////////////////////////////////// */
+.Abuot-Us *{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;  
+}
+.about-index{
+    src: url("D:/Fonts/Bungee_Spice,Cairo,Farro.zip");
+    font-family: "Cairo", sans-serif;
+}
+.Abuot-Us .about-index  .navbar{
+    width: 100%;
+    height: 100px;
+    background-color: #1f2120;
+    display: flex;
+    justify-content: space-around;
+    src: url("D:/Fonts/Bungee_Spice,Cairo,Farro.zip");
+    font-family: "Cairo", sans-serif;
+    font-weight: bolder;
+}
+.Abuot-Us .about-index  .nav-lift  {
+    margin: auto 0;
+    margin-left: 100px;
+}
+.about-index  .nav-lift p{
+    text-decoration: none !important;
+    font-size: 10px;
+    color: white;
+    transform: translateY(-7px);
+    font-weight: normal;
+    text-align: center;
+}
+.about-index .nav-lift a{
+    text-decoration: none !important;
+    font-weight: bolder;
+}
+.about-index .navbar a:hover {
+    color: #5cd2b9;
+    transition: 0.5s;
+}
+.about-index .nav-lift a h3{
+    font-size: 55px;
+    padding: 0;
+    color: #5cd2b9; 
+}
+.about-index .nav-right{
+    display: flex;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+    padding: 0px 20px;
+    
+}
+.about-index .nav-right a{
+    text-decoration: none !important;
+    padding: 0 20px;
+    color: white;
+    font-size: 16px;
+}
+.about-index .nav-right a i{
+    color: #5cd2b9;
+} 
+/* abuot-mike */
+.abuot-mike{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    height: 700px;
+    background-color: black
+}
+.abuot-mike .img-mike{
+  width: 300px;
+  margin: auto 50PX;
+}
+.abuot-mike .img-mike img{
+    width: 350PX;
+    height: 500PX;
+}
+.abuot-mike .taxt-mike{
+  width: 400px;
+  margin: 180px 100px;
+}
+.taxt-mike .tetel{
+    color: #5cd2b9;
+    font-size: 18px;
+}
+.taxt-mike h2{
+    font-size: 50px;
+    line-height: 1;
+    color: white;
+    padding-top: 10px;
+    padding-bottom: 15px;
+}
+.taxt-mike h2 span{
+    color: #5cd2b9;
+}
+.taxt-mike hr{
+    width: 70px;
+    border: 1px solid #5cd2b9;
+}
+.taxt-mike .p-mike{
+    color: #dcdcdcaf;
+    font-size: 14px;
+    line-height: 1.5;
+    width: 400px;
+    padding: 20px 0;
+}
+.taxt-mike h3{
+   color: #5cd2b9;
+   padding: 5px 0;
+}
+.taxt-mike div{
+  padding: 25px 0;
+}
+.taxt-mike  i{
+  color: #5cd2b9;
+  cursor: pointer;
+  padding: 0 15px;
+  font-size: 20px;
+}
+/* nav-centar about */
+.about-centar2{
+    width: 100%;
+    height: 180px;
+    background-color: black;
+    position: relative;
+    z-index: -1;
+}
+.about-centar2:after{
+    content: "";
+    width: 100%;
+    height: 100%;
+    background: #000000;
+    background: linear-gradient(90deg, rgba(0, 0, 0, 0.67) 20%, rgba(89, 194, 171, 0.48) 65%);
+    opacity: .4;
+    position: absolute;
+    z-index: 1;
+}
+.about-centar2 .about_cnt2{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    z-index: 20;
+}
+.aqon_ncantar2 img{
+    width: 160px;
+    height: 60px;
+    padding: 0 10px;
+    filter: grayscale(100%);
+}
+/* our-services about */
+.our-services-about{
+    width: 100%;
+    height: 500px;
+    background-color: black;
+}
+.our-services-about .srvicrs-taxt{
+    text-align: center;
+}
+.our-services-about .srvicrs-taxt h5{
+    color: #5cd2b9;
+    padding: 80px 0 10px;
+}
+.our-services-about .srvicrs-taxt h2{
+    color: white;
+    font-size: 40px;
+    padding-bottom: 7px;
+}
+.our-services-about .srvicrs-taxt h2 span{
+    color: #5cd2b9;
+}
+.our-services-about .srvicrs-taxt hr{
+    width: 70px;
+    border: 2px solid #5cd2b9;
+    margin: auto;
+}
+.our-services-about .srvicrs-taxt p{
+    color: #dcdcdcaf;
+    font-size: 14px;
+    width: 800px;
+    margin: auto;
+    padding: 10px 0;
+}
+.our-services-about .srvicrs-bloks{
+    display: flex;
+    justify-content: center;
+}
+.srvicrs-bloks .srvicrs {
+    width: 220px;
+    text-align: center;
+    margin: 30px 7px;
+    padding: 20px 0;
+    color: white;
+    height: 190px;
+    
+}
+.srvicrs-bloks .srvicrs img{
+    width: 65px;
+    height: 65px;
+}
+.srvicrs-bloks .srvicrs h3{
+    padding: 5px 0;
+}
+.srvicrs-bloks .srvicrs p{
+    color: #dcdcdcaf;
+    font-size: 13px;
+    width: 170px;
+    margin: auto;
+    padding: 10px 0;
+    line-height: 1.4;
+}
+.srvicrs-bloks .srvicrs-3 ,.srvicrs-bloks .srvicrs-1{
+    background: #57C785;
+    background: linear-gradient(180deg, rgba(87, 199, 133, 0) 1%, rgba(92, 210, 185, 0.274) 93%);  
+}
+.srvicrs-bloks .srvicrs-2 ,.srvicrs-bloks .srvicrs-4{
+    background-color: #1f212085;
+    transform: translatey(25px);
+}
+/*.our-team abuot */
+.about-our-team{
+    width: 100%;
+    height: 220px;
+    background-color: #131414fb;
+    src: url("D:/Fonts/Bungee_Spice,Cairo,Farro.zip");
+    font-family: "Cairo", sans-serif;
+    color: white;
+    padding: 100px 0;
+    display: grid;
+    justify-content: center;
+    text-align: center;
+    
+}
+.about-our-team h3{
+    color: #5cd2b9;
+    font-size: 20px;
+}
+.about-our-team h1{
+    font-size: 45px;
+}
+.about-our-team h1 span{
+    color: #5cd2b9;
+}
+.about-our-team hr {
+    width: 100px;
+    border: 2px solid #5cd2b9;
+    margin: 5px;
+    transform: translateX(340px);
+    z-index: 10;
+}
+.about-our-team p{
+    width: 800px;
+    padding: 20px;
+    color: #dcdcdcaf;
+    font-size: 16px;
+    line-height: 1.5;
+}
+/* expert-team */
+.about-expert-team{
+    background-color: #131414fb;
+    padding: 70px 200px;
+    display: grid;
+    grid-template-columns: 480px 480px;
+    grid-template-rows:200px 200px ;
+    gap: 40px 15px;
+    justify-content: center;
+}
+.about-expert-team .about-team{
+    display: flex;
+    background-color: #0f0f0f;
+    color: white;
+    z-index: 20;
+    src: url("D:/Fonts/Bungee_Spice,Cairo,Farro.zip");
+    font-family: "Cairo", sans-serif;
+}
+.about-team img{
+    width: 200px;
+    height: 200px;
+    transform: translate(-30px 40px);
+    filter: grayscale(100%);
+}
+.about-team .about-text h2{
+    padding: 15px 0 0 10px;
+    font-size: 25px;
+}
+.about-team .about-text h3{
+    padding: 5px 10px;
+    font-size: 18px;
+    color: #5cd2b9;
+}
+.about-team .about-text p{
+    padding: 30px 10px;
+    font-size: 16px;
+    color: #dcdcdcaf;
+    line-height: 1.5;
+}
+.about-expert-team .about-team .about-text .aqon i{
+    padding: 10px;
+    color: #5cd2b9;
+}
+.about-expert-team .about-team .about-text .aqon {
+    transform: translateY(-110px);
+    display: flex;
+    justify-content: start;
+}
